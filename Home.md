@@ -1,3 +1,3 @@
-Welcome to the IceandFire04's Ultra Violence wiki!
+Welcome to the IceandFire04's Cataclysm wiki!
 
-This page will be updated more when I make more stuff for this :P
+The real wiki will be linked here later :P
